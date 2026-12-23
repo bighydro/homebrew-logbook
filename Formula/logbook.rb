@@ -1,15 +1,16 @@
 # The Homebrew formula for Logbook: `brew install bighydro/logbook/logbook` once it is published to
 # the tap bighydro/homebrew-logbook (homebrew/README.md says how). The formula installs the
-# openlogbook release from PyPI into its own virtualenv, with its one runtime dependency as a
-# resource, and exposes the `logbook` command. On every release: new url and sha256 here (the
-# release checklist, docs/releasing.md), and the ijson resource when PyPI has a newer one.
+# openlogbook release from PyPI into its own virtualenv, with ijson as a resource so a Homebrew
+# install can read large exports with the `stream` extra (openlogbook has no runtime dependency on a
+# Mac), and exposes the `logbook` command. On every release: new url and sha256 here (the release
+# checklist, docs/releasing.md), and the ijson resource when PyPI has a newer one.
 class Logbook < Formula
   include Language::Python::Virtualenv
 
   desc "Diary that writes itself: your life, in one folder you hold"
   homepage "https://github.com/bighydro/logbook"
-  url "https://files.pythonhosted.org/packages/f8/82/720232c6f7c252b9f35ccdbd48057c52d472e18265fa37d3fb7fdbc06aac/openlogbook-1.3.2.tar.gz"
-  sha256 "3aa3751aff7cfa53099ed4937b1eebbfdf4645aa3290eca1e66fde602418004f"
+  url "https://files.pythonhosted.org/packages/e5/a8/35b47d746442e5a1258a0ed408d448a99a18f18def94d65f6a4431a989a6/openlogbook-1.4.1.tar.gz"
+  sha256 "d172bb02e6423d19f1c00164f5e348261fb6f24b340c891aaaa49be472c24191"
   license "Apache-2.0"
   head "https://github.com/bighydro/logbook.git", branch: "main"
 
